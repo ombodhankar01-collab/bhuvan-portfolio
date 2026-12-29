@@ -18,4 +18,3 @@ I am a third-year Computer Engineering student at SKN Sinhgad Institute of Techn
 
 - **Portfolio** — This personal portfolio website showcasing my background, skills, and projects.
 - **6G ISAC Seminar** — Seminar presentation on 6G Integrated Sensing and Communication (ISAC).
-- **Roz Ek Kahani (YouTube)** — YouTube channel featuring a story every day.
